@@ -294,7 +294,7 @@
     "@github/markdownlint-github": "^0.4.1",
     "@graphql-inspector/core": "^5.0.0",
     "@graphql-tools/load": "^8.0.0",
-    "@jest/globals": "29.7.0",
+    "@jest/globals": "30.0.4",
     "@octokit/rest": "^20.0.2",
     "@playwright/test": "1.39.0",
     "@types/imurmurhash": "^0.1.4",
